@@ -425,7 +425,7 @@
     "kn-Jinju-hotan-GX42_04": "XnC Link to GNodeB Failure",
     "kn-sanchung-sinan2-GX09_02": "VSWR Over Threshold",
     "geochang-sinwon2NX2_07": "External Link to GNodeB Failure, PLMN Service Redundancy Lost, VSWR Over Threshold",
-    "hapcheonhaeinsaNX4_08": "Link Failure",
+    "hapcheonhaeinsaNX4_08": "FRU General Problem",
     "kn-jinju-geumsan-GX01_04": "Link Failure",
     "kn-hadong-bukcheon2-GX02_03": "Link Failure",
     "hapcheon-jangri-NX0_09": "External Alarm, External Link to GNodeB Failure, PLMN Service Redundancy Lost",
@@ -1151,7 +1151,9 @@
     "jinju-hadae-DB2_05": "Link Failure",
     "Uiryeong-chilgokNX2_12": "Link Failure",
     "jinju-hadae-QC1_00": "Input Power Failure",
-    "kn-namhae-namyun3-GX08_02": "Input Power Failure"
+    "kn-namhae-namyun3-GX08_02": "Input Power Failure",
+    "kn-Jinju-sabong2-GX07_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "hapcheonhaeinsaNX0_06": "FRU General Problem"
   },
   "2026-10-21": {
     "kn-sanchung-sinan2-GX07_05": "Link Failure",
@@ -2991,6 +2993,19 @@
     "kn-sancheong-samjang-GX01_01": "FRU General Problem",
     "kn-namhae-namyun3-GX08_02": "Input Power Failure",
     "kn-uiryeong-bongsu2GX12_02": "Link Failure",
+    "kn-sacheon-jeongeui2-GX03_04": "FRU General Problem",
+    "hamyangjigok3DC0_08": "Link Failure",
+    "namhae-nammyeon-NX1_36": "Link Failure",
+    "hapcheon-hapcheon-DA2_07": "FRU General Problem"
+  },
+  "2026-12-02": {
+    "kn-Jinju-sabong2-GX07_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "hapcheonhaeinsaNX4_08": "FRU General Problem",
+    "hapcheonhaeinsaNX0_06": "FRU General Problem",
+    "kn-hamyang-gunja-GX04_05": "FRU General Problem",
+    "kn-hadong-hoengcheon4-GX09_00": "Link Failure",
+    "kn-sancheong-samjang-GX01_01": "FRU General Problem",
+    "kn-namhae-namyun3-GX08_02": "Input Power Failure",
     "kn-sacheon-jeongeui2-GX03_04": "FRU General Problem",
     "hamyangjigok3DC0_08": "Link Failure",
     "namhae-nammyeon-NX1_36": "Link Failure",
