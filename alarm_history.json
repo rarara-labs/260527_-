@@ -1153,11 +1153,7 @@
     "jinju-hadae-QC1_00": "Input Power Failure",
     "kn-namhae-namyun3-GX08_02": "Input Power Failure",
     "kn-Jinju-sabong2-GX07_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
-    "hapcheonhaeinsaNX0_06": "FRU General Problem",
-    "kn-sacheon-jeongeui2-GX14_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
-    "kn-hamyang-gyosan-GX27_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
-    "kn-sanchung-sinan2-GX06_04": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
-    "kn-sanchung-sinan2-GX06_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
+    "hapcheonhaeinsaNX0_06": "FRU General Problem"
   },
   "2026-10-21": {
     "kn-sanchung-sinan2-GX07_05": "Link Failure",
@@ -1175,8 +1171,7 @@
     "sacheon5-LW152_13": "PLMN Service Redundancy Lost, Partly Disconnected, Resource Allocation Failure Service Degraded",
     "kn-hadong-hwagae-GX11_00": "Link Failure",
     "kn-hadong-hwagae-GX11_01": "Link Failure",
-    "hadonghwagaeDA2_01": "PLMN Service Redundancy Lost",
-    "kn-sacheon-jeongeui2-GX14_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
+    "hadonghwagaeDA2_01": "PLMN Service Redundancy Lost"
   },
   "2026-10-20": {
     "jinju-insa-TC7_09": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, Link Degraded",
@@ -1886,8 +1881,7 @@
     "hamyangsudongTA0_32": "Link Failure",
     "hamyangsudongTA0_42": "Link Failure",
     "sacheon-sanam-NX02_03": "External Link to GNodeB Failure, PLMN Service Redundancy Lost",
-    "kn-hadong-cheongam-GX07_05": "VSWR Over Threshold",
-    "kn-hamyang-gyosan-GX27_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
+    "kn-hadong-cheongam-GX07_05": "VSWR Over Threshold"
   },
   "2026-06-15": {
     "sacheon-gonmyeong2-LW173_11": "MO Configuration Not Consistent With Installed Equipment, PLMN Service Redundancy Lost, VSWR Over Threshold",
@@ -2198,9 +2192,7 @@
     "kn-sanchung-sinan2-GX07_04": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
     "sanchungsinan2NX01_02": "Inter Node Feature Incompatibility, PLMN Service Redundancy Lost",
     "sanchungsinan2LW63_09": "External Link to GNodeB Failure, PLMN Service Redundancy Lost",
-    "sanchungsinan2LW63_29": "External Link to GNodeB Failure, PLMN Service Redundancy Lost",
-    "kn-sanchung-sinan2-GX06_04": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
-    "kn-sanchung-sinan2-GX06_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
+    "sanchungsinan2LW63_29": "External Link to GNodeB Failure, PLMN Service Redundancy Lost"
   },
   "2026-03-17": {
     "kn-Jinju-yiban-GX07_00": "Link Failure",
