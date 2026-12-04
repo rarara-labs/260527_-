@@ -3048,5 +3048,15 @@
     "hamyangjigok3DC0_08": "Link Failure",
     "namhae-nammyeon-NX1_36": "Link Failure",
     "hapcheon-hapcheon-DA2_07": "FRU General Problem"
+  },
+  "2026-12-04": {
+    "jinju-insa-TA7_04": "Link Failure",
+    "jinju-insa-TC4_04": "Link Failure",
+    "jinju-insa-TC4_05": "Link Failure",
+    "kn-hamyang-gunja-GX04_05": "FRU General Problem",
+    "kn-sancheong-samjang-GX01_01": "FRU General Problem",
+    "hamyangjigok3DC0_08": "Link Failure",
+    "namhae-nammyeon-NX1_36": "Link Failure",
+    "hapcheon-hapcheon-DA2_07": "FRU General Problem"
   }
 }
