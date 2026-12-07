@@ -1239,7 +1239,13 @@
     "kn-sacheon-sacheon-GX20_01": "Input Power Failure",
     "kn-sancheong-samjang-GX08_01": "Input Power Failure",
     "kn-sanchung-chahwang3-GX10_02": "Input Power Failure",
-    "kn-sanchung-sindeung2-GX02_02": "Link Failure"
+    "kn-sanchung-sindeung2-GX02_02": "Link Failure",
+    "kn-geochang-jusang-GX01_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-geochang-jusang-GX01_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-Jinju-sugok-GX11_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-Jinju-sugok-GX11_02": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-hamyang-aneui3-GX02_02": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-hamyang-aneui3-GX02_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-10-21": {
     "kn-sanchung-sinan2-GX07_05": "Link Failure",
@@ -1527,7 +1533,9 @@
     "Uiryeongyongdeok2DA0_09": "HW Partial Fault, PLMN Service Redundancy Lost, VSWR Over Threshold",
     "jinjugeumsanTC1_03": "PLMN Service Redundancy Lost",
     "kn-sacheon-gonyangW-GX02_05": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert",
-    "kn-jinju-jeongchon-GX17_00": "Critical Temperature Performance Degraded"
+    "kn-jinju-jeongchon-GX17_00": "Critical Temperature Performance Degraded",
+    "kn-geochang-jusang-GX01_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-geochang-jusang-GX01_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-08-28": {
     "hapcheon-ssangbaek2-NX1_06": "PLMN Service Redundancy Lost, VSWR Over Threshold",
@@ -2101,7 +2109,9 @@
     "JinjuyibanNX1_12": "External Link to GNodeB Failure, PLMN Service Redundancy Lost, VSWR Over Threshold",
     "Jinju-hotan-LW221_06": "PLMN Service Redundancy Lost",
     "jinju-insa-TA4_10": "Fan Failure, HW Partial Fault, PLMN Service Redundancy Lost",
-    "sanchung-sindeung2-NX0_00": "PLMN Service Redundancy Lost, VSWR Over Threshold"
+    "sanchung-sindeung2-NX0_00": "PLMN Service Redundancy Lost, VSWR Over Threshold",
+    "kn-Jinju-sugok-GX11_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-Jinju-sugok-GX11_02": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-05-15": {
     "kn-hapcheon-hapcheon-GX14_01": "VSWR Over Threshold",
@@ -2221,7 +2231,9 @@
     "kn-hamyang-gyosan-NX09_13": "PLMN Service Redundancy Lost",
     "kn-hamyang-gunja-GX04_04": "Link Failure",
     "kn-hamyang-gyosan-GX07_07": "Link Failure",
-    "kn-hamyang-gyosan-GX07_08": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert"
+    "kn-hamyang-gyosan-GX07_08": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert",
+    "kn-hamyang-aneui3-GX02_02": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-hamyang-aneui3-GX02_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-04-15": {
     "kn-hamyang-gyosan-GX22_06": "Link Failure"
