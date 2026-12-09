@@ -1262,7 +1262,9 @@
     "kn-jinju-sabong-GX10_02": "Input Power Failure",
     "hapcheon-yulgok-NX0_02": "Input Power Failure",
     "kn-sanchung-sindeung2-GX01_00": "Link Failure",
-    "sanchung-sindeung2-NX0_09": "Input Power Failure"
+    "sanchung-sindeung2-NX0_09": "Input Power Failure",
+    "kn-hadong-geumseong3-GX10_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-hadong-geumseong3-GX10_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-10-21": {
     "kn-sanchung-sinan2-GX07_05": "Link Failure",
@@ -1780,7 +1782,9 @@
     "kn-jinju-hadae-GX09_06": "Link Failure",
     "kn-jinju-hadae-GX09_07": "Link Failure",
     "hapcheon-hapcheon-DB2_10": "PLMN Service Redundancy Lost, VSWR Over Threshold",
-    "kn-jinju-insa-GX64_00": "Input Power Failure"
+    "kn-jinju-insa-GX64_00": "Input Power Failure",
+    "kn-hadong-geumseong3-GX10_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-hadong-geumseong3-GX10_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-08-04": {
     "kn-jinju-hadae-GX02_07": "XnC Link to GNodeB Failure",
