@@ -1276,7 +1276,10 @@
     "kn-hamyang-gyosan-GX01_03": "Input Power Failure",
     "kn-hamyang-gyosan-NX04_09": "Input Power Failure",
     "kn-hamyang-gyosan-NX04_29": "Input Power Failure",
-    "sacheon-donggeum-NX15_05": "Link Failure"
+    "sacheon-donggeum-NX15_05": "Link Failure",
+    "kn-jinju-naedong-GX07_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-jinju-naedong-GX07_02": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-sacheon-jeongeui2-GX11_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-10-21": {
     "kn-sanchung-sinan2-GX07_05": "Link Failure",
@@ -1516,7 +1519,9 @@
     "kn-sanchung-GX02_07": "Link Failure",
     "kn-sanchung-GX02_08": "Link Failure",
     "hamyangjigok3TA0_41": "PLMN Service Redundancy Lost",
-    "kn-sanchung-GX05_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert"
+    "kn-sanchung-GX05_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert",
+    "kn-jinju-naedong-GX07_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-jinju-naedong-GX07_02": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-09-03": {
     "sacheon-yonghyeon-NX1_00": "PLMN Service Redundancy Lost",
@@ -2490,7 +2495,8 @@
   },
   "2026-01-29": {
     "kn-sanchung-geumseo-GX03_08": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
-    "kn-hamyang-gyosan-GX01_02": "Link Failure"
+    "kn-hamyang-gyosan-GX01_02": "Link Failure",
+    "kn-sacheon-jeongeui2-GX11_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-01-20": {
     "kn-hadong-jingyo-GX08_01": "Antenna Calibration DL Failure",
