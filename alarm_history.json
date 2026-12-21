@@ -1301,7 +1301,9 @@
     "kn-geochang-buksang-10-01_04": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert",
     "kn-namhae-gohyeon-GX05_02": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert",
     "kn-namhae-gohyeon-GX05_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert",
-    "kn-namhae-sangju2-GX02_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert"
+    "kn-namhae-sangju2-GX02_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert",
+    "kn-uiryeong-uiryeong-GX02_00": "Link Failure",
+    "kn-uiryeong-uiryeong-GX02_01": "Link Failure"
   },
   "2026-10-21": {
     "kn-sanchung-sinan2-GX07_05": "Link Failure",
@@ -3584,5 +3586,10 @@
     "geochang-mari-NX1_00": "VSWR Over Threshold",
     "kn-sancheong-samjang-GX01_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert, System Restart Alert",
     "hamyangjigok3DC0_08": "FRU General Problem"
+  },
+  "2026-12-21": {
+    "kn-uiryeong-uiryeong-GX02_00": "Link Failure",
+    "kn-uiryeong-uiryeong-GX02_01": "Link Failure",
+    "kn-hadong-hoengcheon4-GX09_00": "Link Failure"
   }
 }
