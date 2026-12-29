@@ -1326,7 +1326,10 @@
     "namhae-seolcheon2-NX1_36": "FRU General Problem",
     "kn-sacheon-donggeum-GX26_05": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
     "gwangyangdaapNX0_14": "Input Power Failure",
-    "namhaeNX4_00": "Input Power Failure"
+    "namhaeNX4_00": "Input Power Failure",
+    "kn-namhae-changsun2-GX04_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-namhae-changsun2-GX04_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-namhae-yidong-GX03_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-10-21": {
     "kn-sanchung-sinan2-GX07_05": "Link Failure",
@@ -3706,7 +3709,10 @@
     "kn-sacheon-yonghyunW-GX09_04": "Input Power Failure",
     "kn-jinju-sabong-GX01_02": "Input Power Failure",
     "kn-Jinju-sabong2-GX03_00": "Input Power Failure",
-    "kn-Jinju-sabong2-GX02_02": "Input Power Failure"
+    "kn-Jinju-sabong2-GX02_02": "Input Power Failure",
+    "kn-namhae-changsun2-GX04_00": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-namhae-changsun2-GX04_01": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert",
+    "kn-namhae-yidong-GX03_03": "Cell Service Available Auto Recovery Successful Alert, Cell Service Unavailable Auto Recovery Initiated Alert"
   },
   "2026-12-29": {
     "geochangNX12_10": "Input Power Failure",
